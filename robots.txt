@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kutfoyqn.github.io/crypto-route-guide-417/sitemap.xml
